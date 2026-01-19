@@ -26,11 +26,11 @@ Sl. No | Sprint No | Date | Part Name / Drawing | Name of the Consumable | Speci
 | 27 | 3 | 04/01/25 | – | Aluminium channel | 50 × 25 | 1 |
 | 28 | 3 | 07/01/25 | – | Nut & screw | – | 8 |
 | 29 | 3 | 07/01/25 | – | Aluminium rods | 10 mm | 1 |
-| 30 | – | – | – | Foam board | 8 mm | 1 |
-| 31 | – | – | – | – | – | – |
-| 32 | – | – | – | – | – | – |
-| 33 | – | – | – | – | – | – |
-| 34 | – | – | – | Screw & nut | 3 mm | 8 |
-| 35 | – | – | – | Foam board | 0.8 cm | 1 |
-| 36 | – | – | – | Hinges | 75 mm | 2 |
+| 30 | 3 | 08/01/25 | – | Foam board | 8 mm | 1 |
+| 31 | 3 | 08/01/25 | – | – | – | – |
+| 32 | 3 | 08/01/25 | – | – | – | – |
+| 33 | 3 | 09/01/25 | – | – | – | – |
+| 34 | 3 | 09/01/25 | – | Screw & nut | 3 mm | 8 |
+| 35 | 3 | 09/01/25 | – | Foam board | 0.8 cm | 1 |
+| 36 | 3 | 09/01/25 | – | Hinges | 75 mm | 2 |
 
